@@ -1,0 +1,8 @@
+httpx
+fastapi
+uvicorn
+sqlalchemy
+aiosqlite
+sqlmodel
+playwright==1.44.0
+pydantic
